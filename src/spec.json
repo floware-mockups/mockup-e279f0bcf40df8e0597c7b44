@@ -1,0 +1,311 @@
+{
+  "title": "Agenda degli eventi culturali",
+  "description": "Organizza gli appuntamenti della biblioteca, consulta le iscrizioni e monitora i posti disponibili.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-eventi",
+      "title": "Calendario eventi",
+      "description": "Panoramica degli eventi culturali in programma e delle disponibilità.",
+      "metrics": [
+        {
+          "label": "Eventi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Iscrizioni registrate",
+          "value": "94"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "36"
+        }
+      ],
+      "columns": [
+        "Evento",
+        "Data",
+        "Ora",
+        "Luogo",
+        "Iscritti",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Storie al crepuscolo",
+          "14/06/2026",
+          "17:30",
+          "Sala Lumo",
+          "12",
+          "8"
+        ],
+        [
+          "Laboratorio di carta",
+          "15/06/2026",
+          "16:00",
+          "Atelier Vela",
+          "9",
+          "11"
+        ],
+        [
+          "Incontro con Nubi",
+          "16/06/2026",
+          "18:00",
+          "Sala Lumo",
+          "18",
+          "2"
+        ],
+        [
+          "Giochi di parole",
+          "17/06/2026",
+          "16:30",
+          "Spazio Ramo",
+          "7",
+          "13"
+        ],
+        [
+          "Letture in giardino",
+          "18/06/2026",
+          "17:00",
+          "Corte Mirto",
+          "15",
+          "5"
+        ],
+        [
+          "Piccoli editori",
+          "19/06/2026",
+          "18:30",
+          "Sala Lumo",
+          "11",
+          "9"
+        ],
+        [
+          "Disegni narrati",
+          "20/06/2026",
+          "10:30",
+          "Atelier Vela",
+          "13",
+          "7"
+        ],
+        [
+          "Musica tra le pagine",
+          "21/06/2026",
+          "17:30",
+          "Corte Mirto",
+          "9",
+          "11"
+        ]
+      ],
+      "form": [
+        "Evento",
+        "Data",
+        "Ora",
+        "Luogo",
+        "Iscritti",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "iscrizioni-eventi",
+      "title": "Iscrizioni",
+      "description": "Consulta le adesioni ai singoli appuntamenti e i posti ancora liberi.",
+      "metrics": [
+        {
+          "label": "Iscrizioni totali",
+          "value": "94"
+        },
+        {
+          "label": "Confermate",
+          "value": "87"
+        },
+        {
+          "label": "In attesa",
+          "value": "7"
+        }
+      ],
+      "columns": [
+        "Evento",
+        "Data",
+        "Ora",
+        "Iscritti",
+        "Posti disponibili",
+        "Stato iscrizioni"
+      ],
+      "rows": [
+        [
+          "Storie al crepuscolo",
+          "14/06/2026",
+          "17:30",
+          "12",
+          "8",
+          "Aperte"
+        ],
+        [
+          "Laboratorio di carta",
+          "15/06/2026",
+          "16:00",
+          "9",
+          "11",
+          "Aperte"
+        ],
+        [
+          "Incontro con Nubi",
+          "16/06/2026",
+          "18:00",
+          "18",
+          "2",
+          "Quasi completo"
+        ],
+        [
+          "Giochi di parole",
+          "17/06/2026",
+          "16:30",
+          "7",
+          "13",
+          "Aperte"
+        ],
+        [
+          "Letture in giardino",
+          "18/06/2026",
+          "17:00",
+          "15",
+          "5",
+          "Aperte"
+        ],
+        [
+          "Piccoli editori",
+          "19/06/2026",
+          "18:30",
+          "11",
+          "9",
+          "Aperte"
+        ],
+        [
+          "Disegni narrati",
+          "20/06/2026",
+          "10:30",
+          "13",
+          "7",
+          "Aperte"
+        ],
+        [
+          "Musica tra le pagine",
+          "21/06/2026",
+          "17:30",
+          "9",
+          "11",
+          "Aperte"
+        ]
+      ],
+      "form": [
+        "Evento",
+        "Data",
+        "Ora",
+        "Iscritti",
+        "Posti disponibili",
+        "Stato iscrizioni"
+      ]
+    },
+    {
+      "id": "sale-e-spazi",
+      "title": "Sale e spazi",
+      "description": "Verifica sede, capienza e disponibilità degli spazi per gli eventi.",
+      "metrics": [
+        {
+          "label": "Spazi utilizzati",
+          "value": "4"
+        },
+        {
+          "label": "Capienza complessiva",
+          "value": "120"
+        },
+        {
+          "label": "Eventi assegnati",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Luogo",
+        "Evento",
+        "Data",
+        "Ora",
+        "Capienza",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Sala Lumo",
+          "Storie al crepuscolo",
+          "14/06/2026",
+          "17:30",
+          "20",
+          "8"
+        ],
+        [
+          "Atelier Vela",
+          "Laboratorio di carta",
+          "15/06/2026",
+          "16:00",
+          "20",
+          "11"
+        ],
+        [
+          "Sala Lumo",
+          "Incontro con Nubi",
+          "16/06/2026",
+          "18:00",
+          "20",
+          "2"
+        ],
+        [
+          "Spazio Ramo",
+          "Giochi di parole",
+          "17/06/2026",
+          "16:30",
+          "20",
+          "13"
+        ],
+        [
+          "Corte Mirto",
+          "Letture in giardino",
+          "18/06/2026",
+          "17:00",
+          "20",
+          "5"
+        ],
+        [
+          "Sala Lumo",
+          "Piccoli editori",
+          "19/06/2026",
+          "18:30",
+          "20",
+          "9"
+        ],
+        [
+          "Atelier Vela",
+          "Disegni narrati",
+          "20/06/2026",
+          "10:30",
+          "20",
+          "7"
+        ],
+        [
+          "Corte Mirto",
+          "Musica tra le pagine",
+          "21/06/2026",
+          "17:30",
+          "20",
+          "11"
+        ]
+      ],
+      "form": [
+        "Luogo",
+        "Evento",
+        "Data",
+        "Ora",
+        "Capienza",
+        "Posti disponibili"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
